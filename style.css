@@ -52,7 +52,7 @@ nav ul li a::after{
     height:3px;
     background:#f4b819;
     position:absolute;
-    left:0;
+    left: 0;
     bottom:-6px;
     transition:0.5s;
 }
@@ -406,7 +406,7 @@ nav ul{
     position:fixed;
     top:0;
     right:-200px;
-    width:200px;
+    width: 200px;
     height:auto;
     padding-top:50px;
     z-index:2;
